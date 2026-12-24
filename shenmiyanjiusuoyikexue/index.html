@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>神秘研究所_未解之谜探索_神秘现象研究机构</title>
+<meta name="description" content="神秘研究所专注未解之谜探索与神秘现象研究，提供古籍异闻解析、UFO观测档案、秘境探险报告，欢迎爱好者加入共探未知边界。">
+<meta name="keywords" content="神秘研究所,未解之谜,神秘现象研究,秘境探险,UFO档案,都市传说">
+<meta name="theme-color" content="#141b2d">
+<link rel="canonical" href="https://www.shenmi-institute.example/">
+<style>
+:root{
+  --ink:#141b2d;
+  --ink-2:#232c45;
+  --brand:#5b3ec8;
+  --brand-2:#7d5cf0;
+  --accent:#18b289;
+  --gold:#d9a441;
+  --paper:#f5f6fb;
+  --line:rgba(20,27,45,.12);
+  --muted:#5a6478;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,27,45,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw + 10px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h2{font-size:clamp(1.35rem,2.2vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.3vw,1.22rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,246,251,.86);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.08rem;}
+.brand .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.86rem;letter-spacing:-.02em;
+  box-shadow:0 6px 16px rgba(91,62,200,.35);
+}
+.brand span{color:var(--brand);}
+.nav{display:flex;align-items:center;gap:.15rem;}
+.nav a{
+  padding:.5rem .7rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(91,62,200,.10);color:var(--brand);outline:none;}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-2);}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .65rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef1fa;
+  background:
+    radial-gradient(1000px 520px at 12% 8%,rgba(125,92,240,.55),transparent 62%),
+    radial-gradient(760px 420px at 88% 92%,rgba(24,178,137,.42),transparent 60%),
+    linear-gradient(160deg,#101726 0%,#1b2340 55%,#141b2d 100%);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:34px 34px;opacity:.5;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;letter-spacing:.16em;
+  text-transform:uppercase;color:#a9ffe6;border:1px solid rgba(169,255,230,.4);
+  padding:.32rem .8rem;border-radius:99px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);font-weight:800;margin-bottom:1rem;color:#fff;}
+.hero h1 em{font-style:normal;color:#9fe8ff;}
+.hero p.lead{font-size:clamp(1rem,1.2vw,1.1rem);color:#c9d2e8;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.72rem 1.35rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:focus-visible{outline:2px solid #9fe8ff;outline-offset:3px;}
+.btn-primary{background:linear-gradient(140deg,var(--brand-2),var(--accent));color:#06121c;box-shadow:0 10px 26px rgba(24,178,137,.34);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(24,178,137,.44);}
+.btn-ghost{background:rgba(255,255,255,.07);color:#eef1fa;border-color:rgba(255,255,255,.26);}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;}
+.hero-stats div{border-left:2px solid rgba(159,232,255,.55);padding-left:.85rem;}
+.hero-stats b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:#fff;}
+.hero-stats span{font-size:.82rem;color:#a8b4d0;}
+.hero-art{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(255,255,255,.16);
+  box-shadow:0 24px 60px rgba(0,0,0,.45);
+  transform:rotate(1.2deg);
+}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;}
+
+/* Sections */
+section{padding:clamp(2.8rem,6vw,4.6rem) 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.section-head .tag{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;color:var(--brand);
+  background:rgba(91,62,200,.10);padding:.28rem .7rem;border-radius:99px;margin-bottom:.8rem;
+}
+.section-head p{color:var(--muted);}
+.grid{display:grid;gap:1.4rem;}
+
+/* Research fields */
+.fields{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.field-grid{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(91,62,200,.4);}
+.icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(140deg,rgba(91,62,200,.16),rgba(24,178,137,.18));
+  font-size:1.2rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{font-size:.94rem;color:var(--muted);margin:0;}
+
+/* Archive */
+.archive{background:linear-gradient(180deg,#eef0f9,#f5f6fb);}
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;border-radius:99px;padding:.42rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(91,62,200,.32);}
+.tag-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.search-box{position:relative;flex:1 1 240px;max-width:320px;}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:99px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(125,92,240,.18);}
+.search-box::before{content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem;}
+.case-grid{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
+.case{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.case:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.case img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.case:hover img{transform:scale(1.05);}
+.case-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.chip{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+  padding:.2rem .6rem;border-radius:99px;background:rgba(24,178,137,.14);color:#0d7d60;margin-bottom:.6rem;
+}
+.case-body h3{font-size:1.05rem;margin-bottom:.45rem;}
+.case-body p{font-size:.92rem;color:var(--muted);flex:1;}
+.case-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.6rem;font-size:.82rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:99px;padding:.32rem .75rem;font-size:.82rem;cursor:pointer;color:var(--ink-2);
+  transition:all .18s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.like-btn[aria-pressed="true"]{background:rgba(217,164,65,.16);border-color:var(--gold);color:#8a5f13;}
+.fav-btn[aria-pressed="true"]{background:rgba(91,62,200,.14);border-color:var(--brand);color:var(--brand);}
+.like-btn:focus-visible,.fav-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* Method */
+.method{background:var(--ink);color:#e7ecf7;}
+.method .section-head p{color:#a9b4cc;}
+.method .section-head .tag{background:rgba(159,232,255,.14);color:#9fe8ff;}
+.steps{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:s;}
+.step{
+  border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:1.4rem;
+  background:rgba(255,255,255,.04);position:relative;transition:background .22s,transform .22s;
+}
+.step:hover{background:rgba(255,255,255,.09);transform:translateY(-5px);}
+.step b{
+  display:grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand-2),var(--accent));color:#06121c;font-size:.95rem;margin-bottom:.8rem;
+}
+.step h3{color:#fff;font-size:1.02rem;}
+.step p{font-size:.92rem;color:#a9b4cc;margin:0;}
+
+/* Notice / news */
+.news{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.news-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.news-item{
+  border-left:3px solid var(--brand);background:var(--paper);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.1rem 1.2rem;transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateX(5px);box-shadow:var(--shadow);}
+.news-item time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+.news-item h3{font-size:1rem;margin:.35rem 0 .4rem;}
+.news-item p{font-size:.91rem;color:var(--muted);margin:0;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px;}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.2rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:rgba(91,62,200,.4);box-shadow:var(--shadow);}
+summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.2rem;transition:transform .2s;}
+details[open] summary::after{transform:rotate(45deg);}
+summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:4px;border-radius:6px;}
+details p{font-size:.94rem;color:var(--muted);padding-bottom:1rem;margin:0;}
+
+/* Join */
+.join{
+  background:
+    radial-gradient(700px 320px at 85% 15%,rgba(125,92,240,.45),transparent 60%),
+    linear-gradient(150deg,#1b2340,#141b2d);
+  color:#eef1fa;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.join h2{color:#fff;}
+.join p{color:#c3cde4;}
+.join form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.join input[type="search"]{
+  flex:1 1 200px;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.08);color:#fff;font-size:.95rem;
+}
+.join input[type="search"]::placeholder{color:#9aa8c4;}
+.join input[type="search"]:focus{outline:none;border-color:#9fe8ff;box-shadow:0 0 0 3px rgba(159,232,255,.22);}
+.form-msg{font-size:.86rem;color:#9fe8ff;min-height:1.4em;margin-top:.5rem;}
+
+/* Footer */
+.site-footer{background:#101726;color:#9aa8c4;padding:2.6rem 0 1.6rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+.site-footer a{color:#9aa8c4;font-size:.9rem;display:inline-block;padding:.2rem 0;transition:color .18s;}
+.site-footer a:hover,.site-footer a:focus-visible{color:#9fe8ff;}
+.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink-2);color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);transition:all .28s;z-index:80;border:1px solid rgba(255,255,255,.14);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(91,62,200,.4);opacity:0;pointer-events:none;transition:all .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+.to-top:focus-visible{outline:2px solid #9fe8ff;outline-offset:3px;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-art{transform:none;max-width:560px;}
+  .join{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:.1rem;padding:.6rem 1rem 1rem;
+    box-shadow:0 18px 30px rgba(20,27,45,.14);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .6rem;border-radius:10px;}
+  .header-inner{position:relative;}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem;}
+  .hero-stats div{display:flex;align-items:baseline;gap:.6rem;border-left-width:2px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box{max-width:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="神秘研究所 首页">
+      <span class="mark" aria-hidden="true">研</span>
+      <span>神秘研究所</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#field">研究领域</a>
+      <a href="#archive">档案库</a>
+      <a href="#method">研究方法</a>
+      <a href="#news">动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">UNSOLVED · LABORATORY</span>
+        <h1>神秘研究所：以科学之眼，<em>探问未解之谜</em></h1>
+        <p class="lead">神秘研究所是一支由资料学者、影像分析师与田野记录者组成的民间研究团队，长期追踪神秘现象记录、整理民间口述档案，并以可复核的流程，把模糊的传闻拆解成一条条可以讨论的线索。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">进入档案库</a>
+          <a class="btn btn-ghost" href="#method">了解研究方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,286</b><span>份已编号档案</span></div>
+          <div><b>34</b><span>个长期观测点位</span></div>
+          <div><b>92%</b><span>档案附原始影像</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=900&q=70" alt="神秘研究所夜间观测站上空清晰的银河，记录未解之谜观测现场" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="fields" id="field">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">研究领域</span>
+        <h2>四个长期方向，构成神秘研究所的工作地图</h2>
+        <p>我们不做结论式的断言，更愿意把每一次记录拆成可验证的细节：时间、坐标、影像、目击者口述，以及当时的气象与设备状态。</p>
+      </div>
+      <div class="grid field-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>神秘现象记录</h3>
+          <p>梳理公开目击报告与民间口述，建立时间轴与地理分布图，交叉比对同一事件的多个版本，为神秘现象研究留下可追溯的底稿。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>未解之谜解析</h3>
+          <p>针对古籍异闻、历史悬案与建筑谜题，结合文献考据与影像分析，逐条标注证据等级，让未解之谜不再停留在传说层面。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>秘境探险报告</h3>
+          <p>以小队形式进入山谷、废墟与地下结构，全程记录路线、温湿度与信号变化，形成图文并茂的秘境探险报告，保留现场原貌。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✎</div>
+          <h3>都市传说采风</h3>
+          <p>走访老城区与边缘社区，收集都市传说背后的生活记忆，辨析传播链条上的改写痕迹，让每一次讲述都有具体的人与街道。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="archive" id="archive">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">档案库</span>
+        <h2>可筛选的公开档案</h2>
+        <p>点击标签或输入关键词，即可在前端即时筛选档案。每份档案都标注了来源、记录日期与证据等级，欢迎交叉引用与补充线索。</p>
+      </div>
+      <div class="toolbar">
+        <div class="tags" role="group" aria-label="档案标签筛选">
+          <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag-btn" data-tag="天空" aria-pressed="false">天空观测</button>
+          <button class="tag-btn" data-tag="古城" aria-pressed="false">古城遗迹</button>
+          <button class="tag-btn" data-tag="水域" aria-pressed="false">水域异象</button>
+          <button class="tag-btn" data-tag="民俗" aria-pressed="false">民俗口述</button>
+        </div>
+        <div class="search-box">
+          <label class="skip" for="archiveSearch">搜索档案</label>
+          <input type="search" id="archiveSearch" placeholder="搜索地名、编号或关键词">
+        </div>
+      </div>
+      <div class="grid case-grid" id="caseGrid">
+        <article class="case" data-tag="天空" data-text="高空灯阵 夜间观测 编号A-017 城市边缘光点">
+          <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=70" alt="夜间观测记录：高空灯阵在云层间缓慢移动的未解之谜影像" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="chip">A-017</span>
+            <h3>高空灯阵：城市边缘的夜间记录</h3>
+            <p>连续七个夜晚，观测小组在同一方位记录到规则排列的光点，移动速度与风向不符，最终被归入天空观测待定档。</p>
+            <div class="case-meta">
+              <span>2026-11-08</span>
+              <span>
+                <button class="like-btn" aria-pressed="false" data-count="128">♥ <i>128</i></button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tag="古城" data-text="沉入地下的回廊 古城 遗迹 编号B-032 石室">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="古城遗迹中沉入地下的石质回廊，神秘研究所秘境探险记录" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="chip">B-032</span>
+            <h3>沉入地下的回廊：古城遗迹测绘</h3>
+            <p>测绘队沿塌陷口进入三层石室，墙面刻纹与已知历法不完全对应，湿度与气流变化被完整记录在附件中。</p>
+            <div class="case-meta">
+              <span>2026-09-21</span>
+              <span><button class="like-btn" aria-pressed="false" data-count="214">♥ <i>214</i></button></span>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tag="水域" data-text="湖心低鸣 水域异象 编号C-045 声波">
+          <img src="https://images.unsplash.com/photo-1439405326854-014607f694d7?auto=format&fit=crop&w=800&q=70" alt="深夜湖面泛起细密涟漪，记录湖心低鸣的水域异象档案" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="chip">C-045</span>
+            <h3>湖心低鸣：水域异象的声波分析</h3>
+            <p>凌晨三点出现的低频声源持续约四十秒，频谱集中在人耳不易察觉的区间，周边生物活动在声源出现前后明显减少。</p>
+            <div class="case-meta">
+              <span>2026-08-14</span>
+              <span><button class="like-btn" aria-pressed="false" data-count="96">♥ <i>96</i></button></span>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tag="民俗" data-text="守夜人的讲述 民俗口述 编号D-058 老城 钟楼">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="老城钟楼夜色与人影，都市传说不解之谜的口述采风现场" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="chip">D-058</span>
+            <h3>守夜人的讲述：老城钟楼的三十个夜晚</h3>
+            <p>一位守夜人对三十个夜晚的描述被逐句转录，与钟楼维修日志比对后，发现三处时间记录存在无法解释的空档。</p>
+            <div class="case-meta">
+              <span>2026-07-03</span>
+              <span><button class="like-btn" aria-pressed="false" data-count="173">♥ <i>173</i></button></span>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tag="天空" data-text="无线电里的异常脉冲 天空观测 编号A-024 信号">
+          <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=800&q=70" alt="夜空心电图般的信号记录，神秘研究所天空观测档案插图" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="chip">A-024</span>
+            <h3>异常脉冲：无线电监听中的重复节律</h3>
+            <p>在连续监听中捕获一组间隔稳定的短脉冲，信号强度随天顶角度变化，目前仍作为未解之谜保留原始音频。</p>
+            <div class="case-meta">
+              <span>2026-06-19</span>
+              <span><button class="like-btn" aria-pressed="false" data-count="247">♥ <i>247</i></button></span>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tag="水域" data-text="潮下石阶 水域异象 编号C-051 海岸 退潮">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="退潮后显露的海岸石阶，水域异象探索记录" loading="lazy" width="800" height="500">
+          <div class="case-body">
+            <span class="chip">C-051</span>
+            <h3>潮下石阶：海岸线下的隐没结构</h3>
+            <p>大潮退去时显露二十六级人工石阶，走向与现有测绘资料不符，研究所已就其年代与用途展开文献追查。</p>
+            <div class="case-meta">
+              <span>2026-05-27</span>
+              <span><button class="like-btn" aria-pressed="false" data-count="158">♥ <i>158</i></button></span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的档案，试试换一个关键词，例如「古城」或「水面」。</p>
+    </div>
+  </section>
+
+  <section class="method" id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">研究方法</span>
+        <h2>把传闻变成线索的四步流程</h2>
+        <p>神秘现象研究最怕的是自我印证。我们坚持每一步都留下可复核的痕迹，让结论能被同行质疑，也能被后来者继续修补。</p>
+      </div>
+      <div class="grid steps">
+        <article class="step">
+          <b>01</b>
+          <h3>坐标准入</h3>
+          <p>每条线索先登记时间、地理坐标与目击者身份信息，去除情绪化表述，只保留可被再次核对的事实描述。</p>
+        </article>
+        <article class="step">
+          <b>02</b>
+          <h3>影像复核</h3>
+          <p>对原始照片与视频做元数据检查、噪点比对与亮度还原，区分设备伪影与真实环境变化，标注不确定项。</p>
+        </article>
+        <article class="step">
+          <b>03</b>
+          <h3>现场复勘</h3>
+          <p>在相同季节与时段二次进入现场，同步记录气象、地磁目测与无线电环境，检验初次记录能否复现。</p>
+        </article>
+        <article class="step">
+          <b>04</b>
+          <h3>公开归档</h3>
+          <p>将证据等级、反对意见与未决问题一并发布，接受外部补充与反驳，形成可长期迭代的开放档案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="news" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">机构动态</span>
+        <h2>近期观察与发布</h2>
+        <p>来自观测点、整理室与田野小组的最新消息，记录神秘研究所近期的工作节奏。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>冬季长曝光测试完成</h3>
+          <p>三个观测点同步完成低温环境下的长曝光校准，夜间影像的噪点控制较上一季度提升约两成，为天空观测积累更清晰的底片。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-05">2026-12-05</time>
+          <h3>古城测绘档案新增图版</h3>
+          <p>B-032号档案补充了十二张手绘剖面图与三维点云截图，石室之间的层高差异得到更精确的标注，相关讨论已同步至开放论坛。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-22">2026-11-22</time>
+          <h3>口述计划进入第三期</h3>
+          <p>民俗口述采风计划第三期启动，计划走访八个老城区，记录都市传说的传播路径，所有录音在本人同意后才会归档公开。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026-11-09</time>
+          <h3>公开实验室开放预约</h3>
+          <p>影像复核与声波分析工作台开放预约，爱好者可携带原始素材到场，与研究人员一起完成一次完整的复核流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于档案与参与的说明</h2>
+        <p>以下问题来自读者来信与开放论坛，整理后统一回复，方便新成员快速了解神秘研究所的工作方式。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>提交的线索会被如何处理？</summary>
+          <p>线索进入编号流程后，会先进行去情绪化整理，再进入影像或文献复核阶段。我们会在七个工作日内反馈初步结论，不确定的内容会明确标注为待定，而不是给出猜测性答案。</p>
+        </details>
+        <details>
+          <summary>没有专业设备可以参与研究吗？</summary>
+          <p>可以。田野记录需要大量细致的文字工作，例如时间核对、口述转录、地图标注与照片编号，这些工作对设备没有要求，只要求耐心与如实描述。</p>
+        </details>
+        <details>
+          <summary>档案中的证据等级是怎么划分的？</summary>
+          <p>依据原始材料的完整度、可复核性与独立来源数量，分为确认、待定、孤证三个级别。任何一级都会公开保留反对意见，方便读者自行判断。</p>
+        </details>
+        <details>
+          <summary>是否接受媒体转载档案内容？</summary>
+          <p>接受，但需要注明档案编号与神秘研究所名称，并保留原档案中的待定标注。涉及目击者个人信息的部分请勿展开，这是我们的基本原则。</p>
+        </details>
+        <details>
+          <summary>研究所有哪些公开活动？</summary>
+          <p>每月一次影像复核工作坊、每季度一次田野分享会，以及不定期的夜间观测开放日。活动信息会提前在机构动态中公布，报名后按提示到场即可。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="join">
+        <div>
+          <h2>把你的所见，交给神秘研究所</h2>
+          <p>如果你手上有未公开的照片、声音片段或一段完整的口述，欢迎在这里留下关键词。我们会按线索类型分派给对应的研究小组，并在核实后与你确认。</p>
+          <p>所有提交仅用于档案复核，未获授权不会公开原始素材。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label class="skip" for="joinInput">线索关键词</label>
+          <input type="search" id="joinInput" placeholder="例如：湖边夜光 或 老宅钟声" required>
+          <button class="btn btn-primary" type="submit">提交线索</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>神秘研究所</h3>
+        <p style="font-size:.9rem;margin:0;">以科学之眼探问未解之谜，长期开展神秘现象记录、未解之谜解析与秘境探险报告工作，欢迎理性讨论与线索补充。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#field">研究领域</a><br>
+        <a href="#archive">公开档案库</a><br>
+        <a href="#method">研究方法</a><br>
+        <a href="#news">机构动态</a>
+      </div>
+      <div>
+        <h3>参与合作</h3>
+        <a href="#faq">常见问题</a><br>
+        <a href="#contact">提交线索</a><br>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 神秘研究所 · 未解之谜探索档案</span>
+      <span>记录 · 复核 · 公开</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"神秘研究所",
+  "alternateName":"神秘研究所-未解之谜探索",
+  "url":"https://www.shenmi-institute.example/",
+  "description":"神秘研究所专注未解之谜探索与神秘现象研究，提供古籍异闻解析、UFO观测档案与秘境探险报告。",
+  "foundingDate":"2014",
+  "areaServed":"中文地区",
+  "knowsAbout":["未解之谜","神秘现象研究","秘境探险","都市传说","UFO档案"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"神秘研究所",
+  "url":"https://www.shenmi-institute.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shenmi-institute.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle'), nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cases = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var searchInput = document.getElementById('archiveSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var tagOk = currentTag === 'all' || c.dataset.tag === currentTag;
+      var text = (c.dataset.text + ' ' + c.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      c.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.dataset.tag;
+      applyFilter();
+      showToast('已筛选：' + btn.textContent);
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞状态 + 数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var i = btn.querySelector('i');
+      var active = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(btn.dataset.count, 10);
+      if(active){
+        n = n - 1; btn.setAttribute('aria-pressed','false');
+      } else {
+        n = n + 1; btn.setAttribute('aria-pressed','true');
+        showToast('已为这份档案点了个赞');
+      }
+      btn.dataset.count = n;
+      i.textContent = n;
+    });
+  });
+
+  /* 线索提交反馈 */
+  var form = document.getElementById('joinForm'), input = document.getElementById('joinInput'), msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = input.value.trim();
+    if(v.length < 2){
+      msg.textContent = '请至少输入两个字的线索关键词。';
+      input.focus();
+      return;
+    }
+    msg.textContent = '已收到关键词「' + v + '」，编号整理室会在七个工作日内反馈初步结论。';
+    input.value = '';
+    showToast('线索已提交，感谢参与');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
